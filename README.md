@@ -1,4 +1,4 @@
-[customer_support_tickets - project.xlsx](https://github.com/user-attachments/files/35970290/customer_support_tickets.-.project.xlsx)# Customer Support Tickets Analysis (Excel)
+# Customer Support Tickets Analysis (Excel)
 
 An Excel dashboard project analyzing 8,469 customer support tickets.
 
@@ -39,9 +39,9 @@ Microsoft Excel (PivotTables, PivotCharts, Dashboard)
 
 ## Files
 - [customer_support_tickets - project.xlsx](https://github.com/user-attachments/files/35970304/customer_support_tickets.-.project.xlsx) : cleaned data, pivots and dashboard
-- <img width="1658" height="663" alt="Screenshot 2026-12-07 134626" src="https://github.com/user-attachments/assets/14b43da5-2aa8-4082-a05f-df9b34bdf162" />
-<img width="1673" height="663" alt="Screenshot 2026-12-07 134653" src="https://github.com/user-attachments/assets/f1facf19-53c9-4aac-913f-d9ce36d3abb0" /> : dashboard previews
-
+- dashboard previews
+<img width="1658" height="663" alt="Screenshot 2026-12-07 134626" src="https://github.com/user-attachments/assets/14b43da5-2aa8-4082-a05f-df9b34bdf162" />
+<img width="1673" height="663" alt="Screenshot 2026-12-07 134653" src="https://github.com/user-attachments/assets/f1facf19-53c9-4aac-913f-d9ce36d3abb0" />
 ## Author
 Adwaith S Nair
 LinkedIn: [linkedin.com/in/adwaithsnair](https://linkedin.com/in/adwaithsnair)
