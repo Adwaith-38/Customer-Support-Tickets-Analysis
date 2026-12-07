@@ -43,7 +43,9 @@ Microsoft Excel (PivotTables, PivotCharts, Dashboard)
 <img width="1658" height="663" alt="Screenshot 2026-12-07 134626" src="https://github.com/user-attachments/assets/14b43da5-2aa8-4082-a05f-df9b34bdf162" />
 <img width="1673" height="663" alt="Screenshot 2026-12-07 134653" src="https://github.com/user-attachments/assets/f1facf19-53c9-4aac-913f-d9ce36d3abb0" />
 ## Author
+
 Adwaith S Nair
+
 LinkedIn: [linkedin.com/in/adwaithsnair](https://linkedin.com/in/adwaithsnair)
 
 GitHub: [github.com/Adwaith-38](https://github.com/Adwaith-38)
