@@ -1,4 +1,4 @@
-# Customer Support Tickets Analysis (Excel)
+[customer_support_tickets - project.xlsx](https://github.com/user-attachments/files/35970290/customer_support_tickets.-.project.xlsx)# Customer Support Tickets Analysis (Excel)
 
 An Excel dashboard project analyzing 8,469 customer support tickets.
 
@@ -33,12 +33,14 @@ Customer support tickets (Kaggle CSV) with ticket type, subject, status, priorit
 - Highest ticket type: Refund request (1,752)
 - Top product by ticket volume: Canon EOS (240)
 
+
 ## Tools
 Microsoft Excel (PivotTables, PivotCharts, Dashboard)
 
 ## Files
-- `customer_support_tickets_-_project.xlsx`: cleaned data, pivots and dashboard
-- `screenshots/`: dashboard previews
+- [customer_support_tickets - project.xlsx](https://github.com/user-attachments/files/35970304/customer_support_tickets.-.project.xlsx) : cleaned data, pivots and dashboard
+- <img width="1658" height="663" alt="Screenshot 2026-12-07 134626" src="https://github.com/user-attachments/assets/14b43da5-2aa8-4082-a05f-df9b34bdf162" />
+<img width="1673" height="663" alt="Screenshot 2026-12-07 134653" src="https://github.com/user-attachments/assets/f1facf19-53c9-4aac-913f-d9ce36d3abb0" /> : dashboard previews
 
 ## Author
 Adwaith S Nair
